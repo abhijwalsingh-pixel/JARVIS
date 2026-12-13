@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. 3D Hologram & Physics Studio",
+  "description": "Interactive 3D holographic engineering studio, real-time physics simulator, and Gemini-powered AI collaborator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

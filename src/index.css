@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --holo-accent: #00f0ff;
+    --holo-accent-rgb: 0 240 255;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    background-color: #030811;
+    color: #e6f6ff;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+}
+
+.font-display {
+  font-family: "Chakra Petch", system-ui, sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom precision sliders */
+input[type="range"].holo-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.22);
+  outline: none;
+}
+
+input[type="range"].holo-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--holo-accent, #00f0ff);
+  border: 2px solid #040b14;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].holo-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type="range"].holo-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--holo-accent, #00f0ff);
+  border: 2px solid #040b14;
+  cursor: pointer;
+}
